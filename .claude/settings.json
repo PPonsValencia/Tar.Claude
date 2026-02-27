@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l c:/PPons/Tar/Tar.Claude/wpf-mvvm/.claude/agents/*.md)"
+    ]
+  }
+}
